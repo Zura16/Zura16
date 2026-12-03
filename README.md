@@ -111,6 +111,14 @@
 
 ---
 
+### Git Performance Graph
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Zura16/Zura16/output/activity-graph.svg" alt="Aalind's GitHub Activity Graph" />
+</p>
+
+---
+
 ### Let's Collaborate
 
 If you're building something meaningful and want to work together—or if you just want to chat tech, design, or life—feel free to [email me](mailto:kaleaalind7@gmail.com) or reach out on [LinkedIn](https://www.linkedin.com/in/aalind-kale-6352b6271/).
